@@ -1,0 +1,150 @@
+.cardapio-completo{
+    width:100%;
+    padding:70px 5%;
+    background:#120b08;
+    color:white;
+}
+
+.cardapio-completo h2{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:50px;
+    color:#ffffff;
+}
+
+/* CAIXAS DAS CATEGORIAS */
+
+.categoria-menu{
+    background:#000;
+    border:2px solid #8d0018;
+    margin-bottom:35px;
+    padding:35px;
+    border-radius:20px;
+    transition:.4s;
+    box-shadow:
+    0 0 15px rgba(141,0,24,.4);
+}
+
+.categoria-menu:hover{
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 25px rgba(141,0,24,.8);
+}
+
+/* TÍTULO DAS CATEGORIAS */
+
+.categoria-menu h3{
+    color:#ffffff;
+    font-size:32px;
+    margin-bottom:25px;
+    border-left:6px solid #8d0018;
+    padding-left:15px;
+}
+
+/* ITENS */
+
+.item-menu{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    transition:.3s;
+}
+
+.item-menu:hover{
+    background:#1b1b1b;
+    border-radius:10px;
+    padding-left:25px;
+}
+
+
+/* NOME */
+
+.item-menu span:first-child{
+    font-size:20px;
+    color:white;
+    font-weight:bold;
+}
+
+
+/* PREÇO */
+
+.item-menu span:last-child{
+    background:#8d0018;
+    color:white;
+    padding:8px 18px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.item-menu span:last-child:hover{
+    background:#b30021;
+}
+
+/* ÚLTIMA LINHA */
+
+.item-menu:last-child{
+    border:none;
+}
+
+.pizza-item{
+position:relative;
+cursor:pointer;
+}
+
+/* ESCONDE */
+
+.ingredientes{
+opacity:0;
+max-height:0;
+overflow:hidden;
+margin-top:10px;
+padding:0;
+font-size:14px;
+line-height:1.5;
+color:#ddd;
+transition:.5s;
+}
+
+/* APARECE AO PASSAR O MOUSE */
+
+.pizza-item:hover .ingredientes{
+opacity:1;
+max-height:100px;
+padding-top:10px;
+color:#ffffff;
+}
+
+
+/* EFEITO EXTRA */
+
+.pizza-item:hover{
+background:#1b1b1b;
+border-left:4px solid #8d0018;
+padding-left:25px;
+
+}
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+.cardapio-completo h2{
+font-size:35px;
+}
+
+.categoria-menu{
+padding:20px;
+}
+
+.categoria-menu h3{
+font-size:24px;
+}
+
+.item-menu{
+flex-direction:column;
+gap:12px;
+text-align:center;
+}
+}
